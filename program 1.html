@@ -3,14 +3,99 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Web Page</title>
+    <title>Complete Interactive Web Page</title>
+    <style>
+        /* Base styles */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        
+        /* Layout container */
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Header design */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin: 0;
+        }
+
+        /* Interactive Button styling */
+        .btn {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        /* Footer design */
+        footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+    </style>
 </head>
 <body>
 
-    <h1>Welcome to My Web Page</h1>
-    <p>This is a simple paragraph of text on your brand new website.</p>
-    
-    <a href="https://google.com" target="_blank">Click here to visit Google</a>
+    <div class="container">
+        <header>
+            <h1>My Fully Functional Web Page</h1>
+            <p>Combining HTML Structure, CSS Styles, and JavaScript Features.</p>
+        </header>
+
+        <main>
+            <h2>About This Template</h2>
+            <p>This code contains everything required for a working site layout. The text structure is set via HTML, the modern look comes from the custom CSS rules inside the head, and the actions are driven by JavaScript.</p>
+            
+            <h2>Interactive Section</h2>
+            <p>Click the button below to trigger a local JavaScript action that changes the text on this screen dynamically.</p>
+            
+            <button class="btn" onclick="runFeature()">Click Me</button>
+            <p id="action-message" style="font-weight: bold; color: #27ae60; margin-top: 15px;"></p>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 My Web Project. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script>
+        // Simple interactive script
+        function runFeature() {
+            document.getElementById("action-message").innerText = "Success! The JavaScript code worked perfectly.";
+        }
+    </script>
 
 </body>
 </html>
